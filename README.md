@@ -56,4 +56,6 @@ Total credit growth hides which sectors drive it. This project uses Reserve Bank
 ## My individual contribution
 **Diya Singh**
 - Prepared an individual research brief, *Indian Banking Credit Sector Growth Monitor*, which extends the analysis to funding pressure, asset quality, capital adequacy and monitoring KPIs.
-- In the group project: [ADD YOUR OWN TASKS HERE]
+- In the group project: conducted
+- Conducted individual research on Indian banking credit growth analysed RBI data and sector wise credit growth trends evaluated Nbfc exp Gold loan and personal loan patterns identified key financial risk and Apis used ai assisted analysis to verify calculations and improve accuracy suggested recommendations for credit risk monitoring and asset quality
+- 
